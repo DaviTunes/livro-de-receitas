@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "prova_parcial_mobile"
+rootProject.name = "prova_final_mobile"
 include(":app")
  

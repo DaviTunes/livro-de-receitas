@@ -14,4 +14,11 @@
     <string name="status_pendente">Você ainda não preparou esta receita.</string>
     <string name="status_concluida">Mandou bem! Receita preparada. 🎉</string>
     <string name="receita_nao_encontrada">Receita não encontrada.</string>
+
+    <string name="concluidas">Concluídas</string>
+    <string name="voltar">Voltar</string>
+    <string name="tentar_novamente">Tentar novamente</string>
+    <string name="erro_carregar">Não foi possível carregar as receitas.</string>
+    <string name="lista_vazia">Nenhuma receita cadastrada.</string>
+    <string name="nenhuma_concluida">Você ainda não concluiu nenhuma receita.</string>
 </resources>

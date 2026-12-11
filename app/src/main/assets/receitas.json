@@ -1,0 +1,243 @@
+[
+  {
+    "id": "bolo-cenoura",
+    "nome": "Bolo de Cenoura",
+    "tempoPreparoMinutos": 50,
+    "ingredientes": [
+      {
+        "id": "1",
+        "nome": "Cenoura média",
+        "quantidade": "3 unidades"
+      },
+      {
+        "id": "2",
+        "nome": "Ovos",
+        "quantidade": "4 unidades"
+      },
+      {
+        "id": "3",
+        "nome": "Óleo",
+        "quantidade": "1 xícara"
+      },
+      {
+        "id": "4",
+        "nome": "Açúcar",
+        "quantidade": "2 xícaras"
+      },
+      {
+        "id": "5",
+        "nome": "Farinha de trigo",
+        "quantidade": "2 xícaras"
+      },
+      {
+        "id": "6",
+        "nome": "Fermento em pó",
+        "quantidade": "1 colher de sopa"
+      }
+    ],
+    "modoPreparo": [
+      "Bata no liquidificador a cenoura, os ovos e o óleo.",
+      "Despeje em uma tigela e misture o açúcar e a farinha.",
+      "Acrescente o fermento e misture delicadamente.",
+      "Asse em forma untada a 180 °C por cerca de 40 minutos."
+    ],
+    "dica": "Para a cobertura, derreta 4 colheres de chocolate em pó com 1 xícara de açúcar, 1 colher de manteiga e 5 colheres de leite.",
+    "imagem": "bolo_cenoura"
+  },
+  {
+    "id": "brigadeiro",
+    "nome": "Brigadeiro",
+    "tempoPreparoMinutos": 25,
+    "ingredientes": [
+      {
+        "id": "1",
+        "nome": "Leite condensado",
+        "quantidade": "1 lata"
+      },
+      {
+        "id": "2",
+        "nome": "Chocolate em pó",
+        "quantidade": "2 colheres de sopa"
+      },
+      {
+        "id": "3",
+        "nome": "Manteiga",
+        "quantidade": "1 colher de sopa"
+      },
+      {
+        "id": "4",
+        "nome": "Chocolate granulado",
+        "quantidade": "a gosto"
+      }
+    ],
+    "modoPreparo": [
+      "Leve ao fogo baixo o leite condensado, o chocolate e a manteiga.",
+      "Mexa sem parar até desgrudar do fundo da panela.",
+      "Deixe esfriar, enrole bolinhas e passe no granulado."
+    ],
+    "dica": "Unte as mãos com manteiga antes de enrolar para não grudar.",
+    "imagem": "brigadeiro"
+  },
+  {
+    "id": "pao-de-queijo",
+    "nome": "Pão de Queijo",
+    "tempoPreparoMinutos": 45,
+    "ingredientes": [
+      {
+        "id": "1",
+        "nome": "Polvilho azedo",
+        "quantidade": "500 g"
+      },
+      {
+        "id": "2",
+        "nome": "Leite",
+        "quantidade": "1 xícara"
+      },
+      {
+        "id": "3",
+        "nome": "Óleo",
+        "quantidade": "1/2 xícara"
+      },
+      {
+        "id": "4",
+        "nome": "Ovos",
+        "quantidade": "2 unidades"
+      },
+      {
+        "id": "5",
+        "nome": "Queijo meia cura ralado",
+        "quantidade": "200 g"
+      },
+      {
+        "id": "6",
+        "nome": "Sal",
+        "quantidade": "1 colher de chá"
+      }
+    ],
+    "modoPreparo": [
+      "Ferva o leite com o óleo e o sal e escalde o polvilho.",
+      "Espere amornar e acrescente os ovos, um de cada vez.",
+      "Misture o queijo e sove até a massa ficar lisa.",
+      "Faça bolinhas e asse a 200 °C por 25 minutos."
+    ],
+    "imagem": "pao_de_queijo"
+  },
+  {
+    "id": "strogonoff-frango",
+    "nome": "Strogonoff de Frango",
+    "tempoPreparoMinutos": 40,
+    "ingredientes": [
+      {
+        "id": "1",
+        "nome": "Peito de frango em cubos",
+        "quantidade": "500 g"
+      },
+      {
+        "id": "2",
+        "nome": "Cebola picada",
+        "quantidade": "1 unidade"
+      },
+      {
+        "id": "3",
+        "nome": "Alho picado",
+        "quantidade": "2 dentes"
+      },
+      {
+        "id": "4",
+        "nome": "Ketchup",
+        "quantidade": "3 colheres de sopa"
+      },
+      {
+        "id": "5",
+        "nome": "Mostarda",
+        "quantidade": "1 colher de sopa"
+      },
+      {
+        "id": "6",
+        "nome": "Creme de leite",
+        "quantidade": "1 caixa"
+      },
+      {
+        "id": "7",
+        "nome": "Champignon",
+        "quantidade": "1 vidro"
+      }
+    ],
+    "modoPreparo": [
+      "Doure o frango temperado com sal e pimenta.",
+      "Junte a cebola e o alho e refogue até murchar.",
+      "Adicione ketchup, mostarda e champignon.",
+      "Desligue o fogo e misture o creme de leite."
+    ],
+    "dica": "Sirva com arroz branco e batata palha.",
+    "imagem": "strogonoff_frango"
+  },
+  {
+    "id": "pudim-leite",
+    "nome": "Pudim de Leite",
+    "tempoPreparoMinutos": 90,
+    "ingredientes": [
+      {
+        "id": "1",
+        "nome": "Leite condensado",
+        "quantidade": "1 lata"
+      },
+      {
+        "id": "2",
+        "nome": "Leite",
+        "quantidade": "a mesma medida da lata"
+      },
+      {
+        "id": "3",
+        "nome": "Ovos",
+        "quantidade": "3 unidades"
+      },
+      {
+        "id": "4",
+        "nome": "Açúcar (calda)",
+        "quantidade": "1 xícara"
+      }
+    ],
+    "modoPreparo": [
+      "Derreta o açúcar até virar caramelo e espalhe na forma.",
+      "Bata no liquidificador o leite condensado, o leite e os ovos.",
+      "Despeje na forma e asse em banho-maria a 180 °C por 1 hora.",
+      "Leve à geladeira por pelo menos 4 horas antes de desenformar."
+    ],
+    "imagem": "pudim_leite"
+  },
+  {
+    "id": "omelete",
+    "nome": "Omelete Simples",
+    "tempoPreparoMinutos": 10,
+    "ingredientes": [
+      {
+        "id": "1",
+        "nome": "Ovos",
+        "quantidade": "2 unidades"
+      },
+      {
+        "id": "2",
+        "nome": "Sal",
+        "quantidade": "1 pitada"
+      },
+      {
+        "id": "3",
+        "nome": "Queijo ralado",
+        "quantidade": "2 colheres de sopa"
+      },
+      {
+        "id": "4",
+        "nome": "Manteiga",
+        "quantidade": "1 colher de chá"
+      }
+    ],
+    "modoPreparo": [
+      "Bata os ovos com o sal.",
+      "Derreta a manteiga em frigideira antiaderente.",
+      "Despeje os ovos, salpique o queijo e dobre ao meio quando firmar."
+    ],
+    "dica": "Fogo baixo deixa a omelete macia por dentro.",
+    "imagem": "omelete"
+  }
+]

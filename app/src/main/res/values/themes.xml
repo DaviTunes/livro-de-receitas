@@ -1,14 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Prova_parcial_mobile" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/laranja_receita</item>
-        <item name="colorOnPrimary">@color/white</item>
-    </style>
-
-    <style name="Theme.Prova_parcial_mobile" parent="Base.Theme.Prova_parcial_mobile" />
-
-    <!-- Cantos arredondados das fotos das receitas (ShapeableImageView) -->
-    <style name="ImagemArredondada">
-        <item name="cornerSize">12dp</item>
-    </style>
+<resources>
+    <!-- Tema só da janela (barra de status etc.); as cores do app ficam no tema Compose. -->
+    <style name="Theme.Prova_final_mobile" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>

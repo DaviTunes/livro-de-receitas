@@ -1,7 +1,9 @@
 package com.example.prova_parcial_mobile.model
 
-import androidx.annotation.DrawableRes
+import kotlinx.serialization.Serializable
 
+// @Serializable: o kotlinx.serialization converte o JSON de assets/receitas.json nesta classe.
+@Serializable
 data class Receita(
     val id: String,
     val nome: String,
@@ -9,9 +11,10 @@ data class Receita(
     val ingredientes: List<Ingrediente>,
     val modoPreparo: List<String>,
     val concluida: Boolean = false,
-    // Opcionais: nem toda receita tem dica ou imagem própria
+    // Opcionais (String?): nem toda receita tem dica ou imagem própria
     val dica: String? = null,
-    @param:DrawableRes val imagemRes: Int? = null
+    // Nome do drawable (ex.: "bolo_cenoura"). Ids de R.drawable não podem ser serializados.
+    val imagem: String? = null
 ) {
     init {
         require(tempoPreparoMinutos > 0) { "tempoPreparoMinutos deve ser maior que 0" }

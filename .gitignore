@@ -18,3 +18,6 @@ local.properties
 .kotlin
 /.idea/deploymentTargetSelector.xml
 /.idea/deviceManager.xml
+
+# Segredos locais (nunca versionar)
+secrets.properties
